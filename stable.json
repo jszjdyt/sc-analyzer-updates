@@ -1,0 +1,31 @@
+{
+  "payload": {
+    "schema": 1,
+    "channel": "stable",
+    "product": "sc-analyzer",
+    "edition": "licensed",
+    "releases": {
+      "mac-arm64": {
+        "version": "6.1.0",
+        "base": "6.1.0",
+        "notes": [
+          "GEO 搜索结果可直接选用，支持同时选择多个 GSE 和样本。",
+          "合并读取时保留数据集来源，可按批次选择 Harmony 或 RPCA。",
+          "新增应用内检查更新和安装包校验。"
+        ],
+        "installer": null
+      },
+      "windows-x64": {
+        "version": "6.1.0",
+        "base": "6.1.0",
+        "notes": [
+          "GEO 搜索结果可直接选用，支持同时选择多个 GSE 和样本。",
+          "合并读取时保留数据集来源，可按批次选择 Harmony 或 RPCA。",
+          "新增应用内检查更新和安装包校验。"
+        ],
+        "installer": null
+      }
+    }
+  },
+  "signature": "kA9upDrARc5xGTzuCU+jnhxtYwXn5QWUi8yXx59uVIQVB7K1dX8eYMDzzYEwjsbdnwpQLf18PAPSBiuoPM/TBQ=="
+}
