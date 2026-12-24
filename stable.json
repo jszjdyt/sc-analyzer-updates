@@ -6,26 +6,32 @@
     "edition": "licensed",
     "releases": {
       "mac-arm64": {
-        "version": "6.1.0",
+        "version": "6.1.2",
         "base": "6.1.0",
         "notes": [
-          "GEO 搜索结果可直接选用，支持同时选择多个 GSE 和样本。",
-          "合并读取时保留数据集来源，可按批次选择 Harmony 或 RPCA。",
-          "新增应用内检查更新和安装包校验。"
+          "改进「扩展分析中心」的启动检查，解决「每细胞基因集合 AUC」等任务查找源码文件时可能中断的问题。",
+          "辅助文件暂时无法校验时，软件会在诊断记录中注明原因。分析需要的输入文件仍按原规则检查。"
         ],
-        "installer": null
+        "installer": {
+          "name": "SCAnalyzer-6.1.2-mac-arm64-Update.scupdate",
+          "bytes": 34496794,
+          "sha256": "6ac0ab2e04da11c9422eb3d24d868c1c056db213560534811009d9cb9926e423"
+        }
       },
       "windows-x64": {
-        "version": "6.1.0",
+        "version": "6.1.2",
         "base": "6.1.0",
         "notes": [
-          "GEO 搜索结果可直接选用，支持同时选择多个 GSE 和样本。",
-          "合并读取时保留数据集来源，可按批次选择 Harmony 或 RPCA。",
-          "新增应用内检查更新和安装包校验。"
+          "改进「扩展分析中心」的启动检查，解决「每细胞基因集合 AUC」等任务查找源码文件时可能中断的问题。",
+          "辅助文件暂时无法校验时，软件会在诊断记录中注明原因。分析需要的输入文件仍按原规则检查。"
         ],
-        "installer": null
+        "installer": {
+          "name": "SCAnalyzer-6.1.2-windows-x64-Update.exe",
+          "bytes": 107909378,
+          "sha256": "2038a71348c10bc01d145c34390890748ba3b8528e13af1d94471ae1a02cbcad"
+        }
       }
     }
   },
-  "signature": "kA9upDrARc5xGTzuCU+jnhxtYwXn5QWUi8yXx59uVIQVB7K1dX8eYMDzzYEwjsbdnwpQLf18PAPSBiuoPM/TBQ=="
+  "signature": "iyTpx+TizJAe4rc/schTYzQD/bE/Yk6huY1WsbuxyoynlgBAeL1hv63piNELqEAu3dbGae5NPZp/AJINT1FWBg=="
 }
