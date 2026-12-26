@@ -6,32 +6,34 @@
     "edition": "licensed",
     "releases": {
       "mac-arm64": {
-        "version": "6.1.2",
+        "version": "6.1.3",
         "base": "6.1.0",
         "notes": [
-          "改进「扩展分析中心」的启动检查，解决「每细胞基因集合 AUC」等任务查找源码文件时可能中断的问题。",
-          "辅助文件暂时无法校验时，软件会在诊断记录中注明原因。分析需要的输入文件仍按原规则检查。"
+          "修复部分 GEO 表达矩阵导入中断的问题。表头从第一个细胞条码开始时，保留首个条码并核对表达列数。已下载的 GSE155468 可以直接重试导入。",
+          "在 AI 设置中选择 DeepSeek 官方时，如果所填内容没有以 sk- 开头，会提醒您检查是否复制完整。",
+          "改善网络不稳定时的更新下载，支持切换线路和断点续传。"
         ],
         "installer": {
-          "name": "SCAnalyzer-6.1.2-mac-arm64-Update.scupdate",
-          "bytes": 34496794,
-          "sha256": "6ac0ab2e04da11c9422eb3d24d868c1c056db213560534811009d9cb9926e423"
+          "name": "SCAnalyzer-6.1.3-mac-arm64-Update.scupdate",
+          "bytes": 34510185,
+          "sha256": "6991785af14c2846d8a8d08d6946149a81045adb9ad09a4f40505c690cc21cca"
         }
       },
       "windows-x64": {
-        "version": "6.1.2",
+        "version": "6.1.3",
         "base": "6.1.0",
         "notes": [
-          "改进「扩展分析中心」的启动检查，解决「每细胞基因集合 AUC」等任务查找源码文件时可能中断的问题。",
-          "辅助文件暂时无法校验时，软件会在诊断记录中注明原因。分析需要的输入文件仍按原规则检查。"
+          "修复部分 GEO 表达矩阵导入中断的问题。表头从第一个细胞条码开始时，保留首个条码并核对表达列数。已下载的 GSE155468 可以直接重试导入。",
+          "在 AI 设置中选择 DeepSeek 官方时，如果所填内容没有以 sk- 开头，会提醒您检查是否复制完整。",
+          "改善网络不稳定时的更新下载，支持切换线路和断点续传。"
         ],
         "installer": {
-          "name": "SCAnalyzer-6.1.2-windows-x64-Update.exe",
-          "bytes": 107909378,
-          "sha256": "2038a71348c10bc01d145c34390890748ba3b8528e13af1d94471ae1a02cbcad"
+          "name": "SCAnalyzer-6.1.3-windows-x64-Update.exe",
+          "bytes": 107970105,
+          "sha256": "ecbe488974b9ecac4d250e8ee655cbc80e5252592903cad3c42116681817385b"
         }
       }
     }
   },
-  "signature": "iyTpx+TizJAe4rc/schTYzQD/bE/Yk6huY1WsbuxyoynlgBAeL1hv63piNELqEAu3dbGae5NPZp/AJINT1FWBg=="
+  "signature": "U9w2XE8FGo5ol5OWOmz3h+t5B5YumQvsKLxyhIqrW9T7DPJlgOtpq7OwQas7xZXl6tYsYLNwZpxlRbi5t0UACg=="
 }
