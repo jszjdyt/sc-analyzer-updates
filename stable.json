@@ -6,34 +6,36 @@
     "edition": "licensed",
     "releases": {
       "mac-arm64": {
-        "version": "6.1.3",
+        "version": "6.1.4",
         "base": "6.1.0",
         "notes": [
-          "修复部分 GEO 表达矩阵导入中断的问题。表头从第一个细胞条码开始时，保留首个条码并核对表达列数。已下载的 GSE155468 可以直接重试导入。",
-          "在 AI 设置中选择 DeepSeek 官方时，如果所填内容没有以 sk- 开头，会提醒您检查是否复制完整。",
-          "改善网络不稳定时的更新下载，支持切换线路和断点续传。"
+          "建议升级到生信许愿机 7.0。安装本次提醒补丁并重启后，点「前往网盘」获取完整安装包和使用手册。",
+          "保留原单细胞流程，生信许愿机新增 Bulk、空间转录组、联合分析、独立绘图和许愿台。",
+          "安装新版后请先点「检查更新」升级至 7.0.1 或更高版本，再导入新授权。原永久授权继续有效。",
+          "本次只更新单细胞分析器至 6.1.4，可继续使用旧版。关闭提醒后，仍可从「检查更新」找回新版下载入口。"
         ],
         "installer": {
-          "name": "SCAnalyzer-6.1.3-mac-arm64-Update.scupdate",
-          "bytes": 34510185,
-          "sha256": "6991785af14c2846d8a8d08d6946149a81045adb9ad09a4f40505c690cc21cca"
+          "name": "SCAnalyzer-6.1.4-mac-arm64-Update.scupdate",
+          "bytes": 34515682,
+          "sha256": "85498b63f908f59dbfe71ce73812a90b7e6307e061ce0bbfe13e3740d66515e9"
         }
       },
       "windows-x64": {
-        "version": "6.1.3",
+        "version": "6.1.4",
         "base": "6.1.0",
         "notes": [
-          "修复部分 GEO 表达矩阵导入中断的问题。表头从第一个细胞条码开始时，保留首个条码并核对表达列数。已下载的 GSE155468 可以直接重试导入。",
-          "在 AI 设置中选择 DeepSeek 官方时，如果所填内容没有以 sk- 开头，会提醒您检查是否复制完整。",
-          "改善网络不稳定时的更新下载，支持切换线路和断点续传。"
+          "建议升级到生信许愿机 7.0。安装本次提醒补丁并重启后，点「前往网盘」获取完整安装包和使用手册。",
+          "保留原单细胞流程，生信许愿机新增 Bulk、空间转录组、联合分析、独立绘图和许愿台。",
+          "安装新版后请先点「检查更新」升级至 7.0.1 或更高版本，再导入新授权。原永久授权继续有效。",
+          "本次只更新单细胞分析器至 6.1.4，可继续使用旧版。关闭提醒后，仍可从「检查更新」找回新版下载入口。"
         ],
         "installer": {
-          "name": "SCAnalyzer-6.1.3-windows-x64-Update.exe",
-          "bytes": 107970105,
-          "sha256": "ecbe488974b9ecac4d250e8ee655cbc80e5252592903cad3c42116681817385b"
+          "name": "SCAnalyzer-6.1.4-windows-x64-Update.exe",
+          "bytes": 103991903,
+          "sha256": "34bcece8b26944c04411dca7ac6a6d5dd58d520bc8a43ca09fcfd52d259607d0"
         }
       }
     }
   },
-  "signature": "U9w2XE8FGo5ol5OWOmz3h+t5B5YumQvsKLxyhIqrW9T7DPJlgOtpq7OwQas7xZXl6tYsYLNwZpxlRbi5t0UACg=="
+  "signature": "EhsJM5psmSRL2lOhfRjueUpUVmcy9Q6hvpDbDRVED7TuGrYSoYk3M+H5FSSdtX/tPZ4wO5g9dsHbc/w4t5PsDw=="
 }
