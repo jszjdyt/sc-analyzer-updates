@@ -6,26 +6,36 @@
     "edition": "licensed",
     "releases": {
       "mac-arm64": {
-        "version": "7.0.0",
+        "version": "7.0.1",
         "base": "7.0.0",
         "notes": [
-          "生信许愿机 7.0 需激活版首个完整安装版本。",
-          "保留原单细胞工作台，增加空间转录组、Bulk、三组学联合分析、独立绘图和虚拟敲减。",
-          "支持 AI 设置、项目管理和本机性能控制。"
+          "支持按授权适用的主版本范围激活。历史全版本永久授权继续有效。新客户请先更新至 7.0.1，再导入 7.x 授权文件。",
+          "优化授权范围与激活提示。超出授权版本时可查看和导出已有结果，新分析按试用权限运行。",
+          "新增离线互动教程与十组跟练。许愿台和各工作台的智能助手可检索 PubMed 文献，支持用自己的模型拟检索式、解读所选摘要及另存题录。",
+          "修复虚拟敲减载入数据后的显示异常，以及重启后调整扰动强度无法重算的问题。"
         ],
-        "installer": null
+        "installer": {
+          "name": "SCAnalyzer-7.0.1-mac-arm64-Update.scupdate",
+          "bytes": 112532722,
+          "sha256": "5e9ae94c6710095a4c2a2bd375529ba8ec5d92ea70cfcf7823e3727e5d63ee36"
+        }
       },
       "windows-x64": {
-        "version": "7.0.0",
+        "version": "7.0.1",
         "base": "7.0.0",
         "notes": [
-          "生信许愿机 7.0 需激活版首个完整安装版本。",
-          "保留原单细胞工作台，增加空间转录组、Bulk、三组学联合分析、独立绘图和虚拟敲减。",
-          "支持 AI 设置、项目管理和本机性能控制。"
+          "支持按授权适用的主版本范围激活。历史全版本永久授权继续有效。新客户请先更新至 7.0.1，再导入 7.x 授权文件。",
+          "优化授权范围与激活提示。超出授权版本时可查看和导出已有结果，新分析按试用权限运行。",
+          "新增离线互动教程与十组跟练。许愿台和各工作台的智能助手可检索 PubMed 文献，支持用自己的模型拟检索式、解读所选摘要及另存题录。",
+          "修复虚拟敲减载入数据后的显示异常，以及重启后调整扰动强度无法重算的问题。"
         ],
-        "installer": null
+        "installer": {
+          "name": "SCAnalyzer-7.0.1-windows-x64-Update.exe",
+          "bytes": 181748456,
+          "sha256": "b765e59658bb1400c3f490330b7a51fb3a798074a1d63f936c8a039ba4a55063"
+        }
       }
     }
   },
-  "signature": "imAa0SSGw8XRWx8SPmrH8jM6yHi0NLF0JJ+nMZIgFGQKMSoH7ihpoGrNx4TyG83lT0Dvf3y9YUi34DlYXnIdBw=="
+  "signature": "LBCL4W/7S2j0utrtIOG4o6Zs+cwrXSN1xAh11pvFv2tPJUG0JTPmLZY6d2PW6CKBr/hcILduD3JX/jpkzVqzDA=="
 }
