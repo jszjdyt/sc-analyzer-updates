@@ -6,36 +6,40 @@
     "edition": "licensed",
     "releases": {
       "mac-arm64": {
-        "version": "7.0.1",
+        "version": "7.0.2",
         "base": "7.0.0",
         "notes": [
-          "支持按授权适用的主版本范围激活。历史全版本永久授权继续有效。新客户请先更新至 7.0.1，再导入 7.x 授权文件。",
-          "优化授权范围与激活提示。超出授权版本时可查看和导出已有结果，新分析按试用权限运行。",
-          "新增离线互动教程与十组跟练。许愿台和各工作台的智能助手可检索 PubMed 文献，支持用自己的模型拟检索式、解读所选摘要及另存题录。",
-          "修复虚拟敲减载入数据后的显示异常，以及重启后调整扰动强度无法重算的问题。"
+          "单细胞导入支持直接选择 10X 压缩或未压缩三件套，兼容旧版 genes.tsv、混合压缩及带括号、加号的 GEO 样本前缀，无需手动改名。",
+          "可直接打开 ZIP、TAR、TAR.GZ 和 TGZ，批量识别多层文件夹中的样本。选中单个 matrix.mtx.gz 时，自动查找同目录下的配套文件。",
+          "导入前可预览样本、细胞数、基因数和匹配状态，调整名称及分组。Cell Ranger 同时有 raw 和 filtered 时优先推荐 filtered。",
+          "增加缺失文件、维度不符和重复匹配提示，支持查看处理进度及取消任务。大矩阵采用分块读取和稀疏存储。",
+          "修复部分 H5AD 稠密矩阵导入时行列方向错误的问题。",
+          "修复智谱等服务获取模型后，下拉列表只显示部分选项的问题。点开列表先显示全部可用模型，也可手动搜索。"
         ],
         "installer": {
-          "name": "SCAnalyzer-7.0.1-mac-arm64-Update.scupdate",
-          "bytes": 112532722,
-          "sha256": "5e9ae94c6710095a4c2a2bd375529ba8ec5d92ea70cfcf7823e3727e5d63ee36"
+          "name": "SCAnalyzer-7.0.2-mac-arm64-Update.scupdate",
+          "bytes": 112616273,
+          "sha256": "338607a0e18dcee1917be6b7b575917feeaa14bd3606b92b077ebabb2ad60dfd"
         }
       },
       "windows-x64": {
-        "version": "7.0.1",
+        "version": "7.0.2",
         "base": "7.0.0",
         "notes": [
-          "支持按授权适用的主版本范围激活。历史全版本永久授权继续有效。新客户请先更新至 7.0.1，再导入 7.x 授权文件。",
-          "优化授权范围与激活提示。超出授权版本时可查看和导出已有结果，新分析按试用权限运行。",
-          "新增离线互动教程与十组跟练。许愿台和各工作台的智能助手可检索 PubMed 文献，支持用自己的模型拟检索式、解读所选摘要及另存题录。",
-          "修复虚拟敲减载入数据后的显示异常，以及重启后调整扰动强度无法重算的问题。"
+          "单细胞导入支持直接选择 10X 压缩或未压缩三件套，兼容旧版 genes.tsv、混合压缩及带括号、加号的 GEO 样本前缀，无需手动改名。",
+          "可直接打开 ZIP、TAR、TAR.GZ 和 TGZ，批量识别多层文件夹中的样本。选中单个 matrix.mtx.gz 时，自动查找同目录下的配套文件。",
+          "导入前可预览样本、细胞数、基因数和匹配状态，调整名称及分组。Cell Ranger 同时有 raw 和 filtered 时优先推荐 filtered。",
+          "增加缺失文件、维度不符和重复匹配提示，支持查看处理进度及取消任务。大矩阵采用分块读取和稀疏存储。",
+          "修复部分 H5AD 稠密矩阵导入时行列方向错误的问题。",
+          "修复智谱等服务获取模型后，下拉列表只显示部分选项的问题。点开列表先显示全部可用模型，也可手动搜索。"
         ],
         "installer": {
-          "name": "SCAnalyzer-7.0.1-windows-x64-Update.exe",
-          "bytes": 181748456,
-          "sha256": "b765e59658bb1400c3f490330b7a51fb3a798074a1d63f936c8a039ba4a55063"
+          "name": "SCAnalyzer-7.0.2-windows-x64-Update.exe",
+          "bytes": 83283609,
+          "sha256": "a1031b2e24c9595c2b89b2f88f9f450be1f883ce8792c30010382242fbf1b3bc"
         }
       }
     }
   },
-  "signature": "LBCL4W/7S2j0utrtIOG4o6Zs+cwrXSN1xAh11pvFv2tPJUG0JTPmLZY6d2PW6CKBr/hcILduD3JX/jpkzVqzDA=="
+  "signature": "i/PChCiL+BiL+WOx5HJQeYDaqV66SFowRBs0HB1taThBBKcTf4HJGeXLeIRRpzJCmpjsPTZKaLThc8ANf5/1BQ=="
 }
