@@ -1,0 +1,47 @@
+{
+  "payload": {
+    "schema": 1,
+    "channel": "stable",
+    "product": "sc-analyzer",
+    "edition": "unrestricted",
+    "releases": {
+      "mac-arm64": {
+        "version": "7.1.1",
+        "base": "7.0.0",
+        "notes": [
+          "图表支持按实际统计结果解读、连续追问和项目综合分析。从临床问题出发可核对设计，确认后分步运行。",
+          "新增分析报告和论文工作台，支持中英文编辑、Word 与 PDF 导出。图表或数据改变时提示复核受影响的段落。",
+          "修正双细胞检测的质控图标题、方法与摘要。新稿按执行记录描述，调整图序不再改变摘要主线。",
+          "修正研究计划对否定条件、目标细胞与基因、批次处理及 TPM 单位的识别。",
+          "单细胞 Step 4 组间差异按供体汇总原始计数，区分配对与独立供体。重复不足仅展示描述统计。修正富集气泡图与表中 RichFactor 不一致的问题。",
+          "历史结果保留原样。旧版 Step 4 组间检验和富集图建议核对供体信息后重跑。同步更新离线教程与练习。",
+          "与客户版同步在线更新。按原版别自动选择补丁，升级后继续免激活。"
+        ],
+        "installer": {
+          "name": "SCAnalyzer-7.1.1-mac-arm64-Personal-Update.scupdate",
+          "bytes": 114269222,
+          "sha256": "18397b90d199bcf2ea1e1a4bcaaf7ad83ea0580722979ef7e837b9cd1d3a8041"
+        }
+      },
+      "windows-x64": {
+        "version": "7.1.1",
+        "base": "7.0.0",
+        "notes": [
+          "图表支持按实际统计结果解读、连续追问和项目综合分析。从临床问题出发可核对设计，确认后分步运行。",
+          "新增分析报告和论文工作台，支持中英文编辑、Word 与 PDF 导出。图表或数据改变时提示复核受影响的段落。",
+          "修正双细胞检测的质控图标题、方法与摘要。新稿按执行记录描述，调整图序不再改变摘要主线。",
+          "修正研究计划对否定条件、目标细胞与基因、批次处理及 TPM 单位的识别。",
+          "单细胞 Step 4 组间差异按供体汇总原始计数，区分配对与独立供体。重复不足仅展示描述统计。修正富集气泡图与表中 RichFactor 不一致的问题。",
+          "历史结果保留原样。旧版 Step 4 组间检验和富集图建议核对供体信息后重跑。同步更新离线教程与练习。",
+          "与客户版同步在线更新。按原版别自动选择补丁，升级后继续免激活。"
+        ],
+        "installer": {
+          "name": "SCAnalyzer-7.1.1-windows-x64-Personal-Update.exe",
+          "bytes": 84983619,
+          "sha256": "9ace764afd7b3f35df72aa74bfdb2f1bf86f548fa91c9de119d8717fe63b95af"
+        }
+      }
+    }
+  },
+  "signature": "krJeBYfvHAqxfAh3+bWe7E0fdQkQctD85IPEZTdSkssCIHyFjO7oR+GTGNeBuvHrWQs+KjNyDi5na1iWmPMdAQ=="
+}
